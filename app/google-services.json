@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "648139520446",
+    "firebase_url": "https://finalsproject-bf9ae-default-rtdb.firebaseio.com",
+    "project_id": "finalsproject-bf9ae",
+    "storage_bucket": "finalsproject-bf9ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648139520446:android:22728a7e8654d343fc61ef",
+        "android_client_info": {
+          "package_name": "com.example.finals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9r70r8y7hNKMr4ZbQXyuTizZUWsvNcbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648139520446:android:6164a87883e3996cfc61ef",
+        "android_client_info": {
+          "package_name": "com.example.finalsproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9r70r8y7hNKMr4ZbQXyuTizZUWsvNcbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
